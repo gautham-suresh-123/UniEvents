@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – UniEvents</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">UNIEVENTS</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <a href="register.html" class="join-btn">Join Now</a>
+</header>
+
+
+<!-- Page Hero -->
+<div class="contact-hero">
+  <h1>Get In <span style="color:var(--gold);">Touch</span></h1>
+  <p>Have a question about an event, need help with registration, or want to collaborate? We'd love to hear from you.</p>
+</div>
+
+
+<!-- Main Grid -->
+<div class="contact-grid">
+
+  <!-- LEFT: Contact Form -->
+  <div class="contact-form-card">
+    <h2>Send us a Message</h2>
+    <form class="contact-form" id="contactForm">
+
+      <input type="text" id="cName" placeholder="Your Full Name" required>
+
+      <input type="email" id="cEmail" placeholder="Your Email Address" required>
+
+      <select id="cSubject" required>
+        <option value="">Select Subject</option>
+        <option>Event Registration Help</option>
+        <option>Event Information</option>
+        <option>Technical Issue</option>
+        <option>Collaboration / Sponsorship</option>
+        <option>Feedback</option>
+        <option>Other</option>
+      </select>
+
+      <textarea id="cMessage" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit" class="contact-submit-btn">Send Message ✉️</button>
+
+    </form>
+  </div>
+
+
+  <!-- RIGHT: Info Panel -->
+  <div class="contact-info-panel">
+
+    <!-- Contact Details -->
+    <div class="contact-info-card">
+      <h2>Contact Information</h2>
+
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div class="contact-item-text">
+          <div class="label">Email</div>
+          <div class="value">events@college.in</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-item-text">
+          <div class="label">Phone</div>
+          <div class="value">+91 98765 43210</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /contact-info-panel -->
+
+</div><!-- /contact-grid -->
+
+
+<!-- Contact Success Popup -->
+<div id="contactPopup" class="popup">
+  <div class="popup-content">
+    <h2>✔ Message Sent!</h2>
+    <p>Thanks for reaching out. We'll get back to you within 1–2 working days.</p>
+    <button onclick="closeContactPopup()">Close</button>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">UNIEVENTS</span>
+        <p>Your one-stop platform for discovering, tracking, and registering for campus events.</p>
+        <div class="footer-social" style="margin-top:16px;">
+          <a href="#" title="Instagram"></a>
+          <a href="#" title="Twitter"></a>
+          <a href="#" title="LinkedIn"></a>
+          <a href="#" title="YouTube"></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="events.html">Technical</a>
+        <a href="events.html">Cultural</a>
+        <a href="events.html">Ongoing</a>
+        <a href="events.html">Upcoming</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:events@university.edu">events@university.edu</a>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="contact.html">Send a Message</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 University

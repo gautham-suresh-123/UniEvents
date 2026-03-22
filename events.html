@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events – UniEvents</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">UNIEVENTS</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="events.html" class="active">Events</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="register.html" class="join-btn">Join Now</a>
+</header>
+
+<section class="events">
+  <h1>University Events</h1>
+
+  <div class="events-toolbar">
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="technical">Technical</button>
+      <button class="filter-btn" data-filter="cultural">Cultural</button>
+      <button class="filter-btn" data-filter="ongoing">Ongoing</button>
+      <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" id="searchInput" placeholder="Search events...">
+    </div>
+  </div>
+
+  <div class="event-grid" id="eventGrid">
+
+    <div class="card"
+      data-category="technical"
+      data-status="ongoing"
+      data-title="Hackathon"
+      data-desc="A 24-hour coding marathon where student teams compete to build innovative tech solutions from scratch. Work with peers, tackle real-world challenges, and impress industry judges."
+      data-date="June 10, 2025"
+      data-time="9:00 AM – June 11, 9:00 AM"
+      data-venue="Main Auditorium, Block A"
+      data-seats="60"
+      data-emoji="💻">
+      <span class="status-tag ongoing">ONGOING</span>
+      <div class="card-img-placeholder" style="background:linear-gradient(135deg,#1a1f2e,#0f172a);">💻</div>
+      <h3>Hackathon</h3>
+      <div class="card-meta">
+        <span>📅 June 10, 2025</span>
+        <span>📍 Main Auditorium</span>
+      </div>
+      <p>24-hour coding competition where students build innovative projects.</p>
+      <div class="card-actions">
+        <a href="register.html?event=Hackathon" class="register-link">Register →</a>
+      </div>
+    </div>
+
+    <div class="card"
+      data-category="technical"
+      data-status="upcoming"
+      data-title="AI Workshop"
+      data-desc="Hands-on workshop on Artificial Intelligence and Machine Learning. Learn to build and deploy real ML models, explore neural networks, and get exposure to industry tools like TensorFlow and PyTorch."
+      data-date="June 18, 2025"
+      data-time="10:00 AM – 4:00 PM"
+      data-venue="CS Lab, Block B"
+      data-seats="40"
+      data-emoji="🤖">
+      <span class="status-tag upcoming">UPCOMING</span>
+      <div class="card-img-placeholder" style="background:linear-gradient(135deg,#1a1a2e,#16213e);">🤖</div>
+      <h3>AI Workshop</h3>
+      <div class="card-meta">
+        <span>📅 June 18, 2025</span>
+        <span>📍 CS Lab, Block B</span>
+      </div>
+      <p>Hands-on workshop on Artificial Intelligence and Machine Learning.</p>
+      <div class="card-actions">
+        <a href="register.html?event=AI Workshop" class="register-link">Register →</a>
+      </div>
+    </div>
+
+    <div class="card"
+      data-category="cultural"
+      data-status="upcoming"
+      data-title="Dance Fest"
+      data-desc="University cultural dance competition showcasing the diverse talent of our students. Solo, duet, and group performances are welcome. Categories include classical, folk, western, and freestyle."
+      data-date="June 22, 2025"
+      data-time="5:00 PM – 9:00 PM"
+      data-venue="Open Air Theatre"
+      data-seats="100"
+      data-emoji="💃">
+      <span class="status-tag upcoming">UPCOMING</span>
+      <div class="card-img-placeholder" style="background:linear-gradient(135deg,#2d1b4e,#1a0a2e);">💃</div>
+      <h3>Dance Fest</h3>
+      <div class="card-meta">
+        <span>📅 June 22, 2025</span>
+        <span>📍 Open Air Theatre</span>
+      </div>
+      <p>University cultural dance competition showcasing talent.</p>
+      <div class="card-actions">
+        <a href="register.html?event=Dance Fest" class="register-link">Register →</a>
+      </div>
+    </div>
+
+    <div class="card"
+      data-category="cultural"
+      data-status="ongoing"
+      data-title="Music Night"
+      data-desc="Live musical performances by student bands and solo artists. Experience a magical evening of original compositions and covers across genres — rock, indie, classical, and more."
+      data-date="June 12, 2025"
+      data-time="7:00 PM – 10:00 PM"
+      data-venue="Amphitheatre, Block C"
+      data-seats="200"
+      data-emoji="🎵">
+      <span class="status-tag ongoing">ONGOING</span>
+      <div class="card-img-placeholder" style="background:linear-gradient(135deg,#1f2d1a,#0f1a0a);">🎵</div>
+      <h3>Music Night</h3>
+      <div class="card-meta">
+        <span>📅 June 12, 2025</span>
+        <span>📍 Amphitheatre</span>
+      </div>
+      <p>Live musical performances by student bands.</p>
+      <div class="card-actions">
+        <a href="register.html?event=Music Night" class="register-link">Register →</a>
+      </div>
+    </div>
+
+  </div><!-- /event-grid -->
+</section>
+
+
+
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">UNIEVENTS</span>
+        <p>Your one-stop platform for discovering, tracking, and registering for campus events.</p>
+        <div class="footer-social" style="margin-top:16px;">
+          <a href="#" title="Instagram"></a>
+          <a href="#" title="Twitter"></a>
+          <a href="#" title="LinkedIn"></a>
+          <a href="#" title="YouTube"></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="events.html">Technical</a>
+        <a href="events.html">Cultural</a>
+        <a href="events.html">Ongoing</a>
+        <a href="events.html">Upcoming</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+   	<a href="mailto:events@university.edu">events@university.edu</a>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="contact.html">Send a Message</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 University Event Platform. All rights reserved.</p>
+      <div style="display:flex;gap:20px;">
+        <a href="#">Privacy Policy</a>

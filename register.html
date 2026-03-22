@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register – UniEvents</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">UNIEVENTS</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="register.html" class="active">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="register.html" class="join-btn">Join Now</a>
+</header>
+
+<section class="register">
+  <h1>Event Registration</h1>
+  <p class="subtitle">Fill in your details to secure your spot.</p>
+
+  <form id="registerForm">
+
+    <!-- Auto-fill notice — shown when event is pre-selected via URL -->
+    <div class="autofill-notice" id="autofillNotice">
+      ✅ Event pre-selected from your click. Confirm below and fill in your details.
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="name" placeholder="Full Name" required>
+    </div>
+
+    <div class="input-group">
+      <input type="email" id="email" placeholder="College Email ID" required>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="roll" placeholder="Roll Number" required>
+    </div>
+
+    <div class="input-group">
+      <select id="department" required>
+        <option value="">Select Department</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>MECH</option>
+        <option>CIVIL</option>
+        <option>AI</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <select id="year" required>
+        <option value="">Select Year</option>
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <select id="event" required>
+        <option value="">Select Event</option>
+        <option>Hackathon</option>
+        <option>AI Workshop</option>
+        <option>Dance Fest</option>
+        <option>Music Night</option>
+      </select>
+    </div>
+
+    <button type="submit">Register Now</button>
+
+  </form>
+</section>
+
+
+<!-- Success Popup -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h2>✔ Registration Successful!</h2>
+    <p id="popupText"></p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">UNIEVENTS</span>
+        <p>Your one-stop platform for discovering, tracking, and registering for campus events.</p>
+        <div class="footer-social" style="margin-top:16px;">
+          <a href="#" title="Instagram"></a>
+          <a href="#" title="Twitter"></a>
+          <a href="#" title="LinkedIn"></a>
+          <a href="#" title="YouTube"></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="events.html">Technical</a>
+        <a href="events.html">Cultural</a>
+        <a href="events.html">Ongoing</a>
+        <a href="events.html">Upcoming</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:events@university.edu">events@university.edu</a>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="contact.html">Send a Message</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 University Event Platform. All rights reserved.</p>
+      <div style="display:flex;gap:20px;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="contact.html">Support</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
